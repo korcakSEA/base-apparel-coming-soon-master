@@ -1,0 +1,30 @@
+// Colors
+
+$white:    hsl(0, 100%, 100%);
+$gray-900 :hsl(0, 6%, 24%);
+$black:    hsl(0, 0%, 0%);
+
+$red-400 : hsl(0, 93%, 68%);
+$pink-400: hsl(0, 36%, 70%);
+
+// Gradient colors
+$gradient-1: linear-gradient(160deg, hsl(0, 80%, 86%) 0%, hsl(0, 74%, 74%) 40%);
+$gradient-1-light: linear-gradient(
+  160deg,
+  hsl(0 80% 86% / 80%) 0%,   // 80% opacity
+  hsl(0 74% 74% / 80%) 40%
+);
+$gradient-2: linear-gradient(160deg, hsl(0, 0%, 100%) 20%, hsl(0, 100%, 98%) 100%);
+$gradient-3: linear-gradient(15deg, hsl(0, 100%, 97%) 25%, hsl(0, 100%, 100%) 75%);
+
+// Spacing
+$spacing-0 :0px;
+$spacing-100 :8px;
+$spacing-200 :16px;
+$spacing-300 :24px;
+$spacing-400 :32px;
+$spacing-500 :40px;
+$spacing-800 :64px;
+$spacing-1000 :80px;
+$spacing-1100 :88px;
+$spacing-1700 :136px;

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./dist/css/main.css">
+
+  <title>Frontend Mentor | Base Apparel coming soon page</title>
+
+</head>
+
+<body>
+
+  <header>
+    <div class="content__container">
+      <div class="wrapper">
+        <!-- Logo -->
+        <img src="./dist/images/logo.svg" alt="Base Apparel Logo" class="wrapper__logo">
+        <!-- Wrapper Main; Contains mobile image, Text and email -->
+        <div class="wrapper__main">
+          <!-- Mobile image -->
+          <img src="./dist/images/hero-mobile.jpg" alt="woman with orange shirt posing infront of home plant"
+            class="wrapper__image">
+          <!-- Text and email container -->
+          <div class="wrapper__content__main">
+            <!-- Wrapper content will define the size of wrapper in desktop screensize -->
+            <div class="wrapper__content">
+              <!-- Text -->
+              <div class="wrapper__text">
+                <h1><span>We're</span> coming soon</h1>
+                <p>
+                  Hello fellow shoppers! We're currently building our new fashion store.
+                  Add your email below to stay up-to-date with announcements and our launch deals.
+                </p>
+              </div>
+              <!-- Email -->
+              <form action="#" method="post" class="wrapper__email" novalidate>
+                <div class="email">
+                  <input type="email" name="email" id="email" placeholder="Email Address" class="email__input" required>
+                  <img src="./dist/images/icon-error.svg" alt="invalid email icon" class="email__error">
+                  <div class="js-error" aria-live="polite"></div>
+                </div>
+                <button type="submit" class="email__btn" aria-label="Submit email">
+                  <img src="./dist/images/icon-arrow.svg" alt="">
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img src="./dist/images/hero-desktop.jpg" aria-hidden="true" class="desktop-image">
+    </div>
+  </header>
+  <script src="./index.js"></script>
+</body>
+
+</html>
