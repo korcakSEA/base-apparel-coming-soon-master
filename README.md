@@ -31,7 +31,7 @@ Users should be able to:
 ### Links
 
 - Solution URL:(https://github.com/korcakSEA/base-apparel-coming-soon-master.git)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: (https://korcaksea.github.io/base-apparel-coming-soon-master/)
 
 ## My process
 
